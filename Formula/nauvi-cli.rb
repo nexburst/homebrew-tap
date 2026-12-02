@@ -12,19 +12,19 @@ class NauviCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nexburst/nauvi/releases/download/v0.4.4/nauvi-cli-v0.4.4-aarch64-apple-darwin.tar.gz"
-      sha256 "52bd3c8d8d48b3e7f4b95c05876bb06619c6beba47a104d067e344b37d46bde5"
+      url "https://github.com/nexburst/nauvi/releases/download/v0.5.0/nauvi-cli-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4c6f0d44849467373b51cf0aa79b5059a4f05f01438f58c2b56e716087f77c6c"
     end
     on_intel do
-      url "https://github.com/nexburst/nauvi/releases/download/v0.4.4/nauvi-cli-v0.4.4-x86_64-apple-darwin.tar.gz"
-      sha256 "8ef6996ad653a02b319bf4960e9ce7a9286c2a607f3d571070bceea5648f3412"
+      url "https://github.com/nexburst/nauvi/releases/download/v0.5.0/nauvi-cli-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9edc6e01f69e87383d08f215d01e88ece4f83fd7617fd67e88ffb78ac6aa3a26"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/nexburst/nauvi/releases/download/v0.4.4/nauvi-cli-v0.4.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3d073f2ca10d5e94ef0c74d3f0458eb6726f548c2469afa66b46c234481e77bc"
+      url "https://github.com/nexburst/nauvi/releases/download/v0.5.0/nauvi-cli-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b934d57761f35945600c4144565e2544c29347a7a077c1bb045ae9686f932777"
     end
   end
 
